@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+.venv/
+venv/
+
+# Never include clinical imaging data or patient information in the public repo.
+*.dcm
+*.nii
+*.nii.gz
+patient-data/
+private/
